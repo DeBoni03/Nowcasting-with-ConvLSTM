@@ -18,7 +18,7 @@ First contact with real-world meteorological radar reflectivity data.
 * **Objective:** Transitioning from the deterministic MNIST environment to the highly stochastic, sparse nature of weather patterns.
 * **Focus:** Data pipeline prototyping, handling continuous spatial variables, and assessing the "blurring" effect typical of standard regression losses (like MSE/MAE) when applied to fluid dynamics.
 
-### 3. Full Nowcasting Architecture & Custom Loss (NOWCASTING METEO.ipynb)
+### 3. Full Nowcasting Architecture & Custom Loss (`NOWCASTING METEO.ipynb`)
 The culmination of the preliminary experimental phases. This notebook introduces the complete spatiotemporal predictive framework, deploying a robust Encoder-Decoder ConvLSTM network designed to handle the highly unbalanced and stochastic nature of real-world precipitation data.
 
 * **Objective:** Forecast meteorological radar reflectivity up to 30 minutes ahead while actively mitigating the spatial "double penalty" effect and addressing the sparsity of extreme weather events.
